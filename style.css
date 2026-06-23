@@ -1,0 +1,108 @@
+@import url(https://fonts.googleapis.com/css?family=Young+Serif:regular);
+@import url(https://fonts.googleapis.com/css?family=Outfit:100,200,300,regular,500,600,700,800,900);
+
+/* RESETS */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    width: 100%;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.container{
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 12px;
+    background-color: hsl(0, 0%, 100%);
+}
+.recipe{
+    margin: 0 1em;
+}
+img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 1em auto;
+}
+h1{
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    margin-bottom: 0.7em;
+}
+p{
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+    margin-bottom: 1em;
+}
+.preparation{
+    background-color: rgba(221, 160, 221, 0.438);
+    border-radius: 12px;
+    padding: 1em;
+    margin-bottom: 1em;
+}
+.preparation p{
+    font-weight: 600;
+    color: hsl(332, 68%, 57%);
+}
+.preparation li{
+    text-align: start;
+    margin-left: 1.5em;
+}
+h2{
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    color: hsl(14, 45%, 36%);
+    font-size: 1.2em;
+    margin-bottom: 1em;
+}
+li{
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+    margin-bottom: 0.8em;
+}
+
+.ingredients{
+    border-bottom: 2px solid hsla(33, 7%, 32%, 0.168);
+    margin-bottom: 1em;
+}
+.ingredients li{
+    margin-left: 1.5em;
+}
+.ingredients li:last-child{
+    margin-bottom: 1em;
+}
+
+.instructions li{
+    margin-left: 1.5em;
+}
+.instructions{
+    border-bottom: 2px solid hsla(33, 7%, 32%, 0.168);
+    margin-bottom: 1em;
+}
+
+.nutrition table{
+    width: 100%;
+    margin-bottom: 1em;
+}
+.nutrition td{
+    border-bottom: 1px solid hsla(33, 7%, 32%, 0.168);
+    padding: 12px 8px;
+}
+.nutrition .value{
+    text-align: left;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+tr:last-child td{
+    border-bottom: none;
+}
